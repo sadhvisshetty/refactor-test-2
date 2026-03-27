@@ -1,0 +1,1 @@
+print('Git app.py file works properly')
